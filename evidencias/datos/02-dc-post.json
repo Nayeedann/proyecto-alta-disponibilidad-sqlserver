@@ -1,0 +1,12 @@
+﻿{
+    "Paso":  "02-dc-post",
+    "Dominio":  "ad-ha.test",
+    "NetBIOS":  "AD-HA",
+    "NivelFuncional":  "Windows2016Domain",
+    "CuentaServicio":  "AD-HA\\sqlsvc",
+    "Testigo":  "\\\\DC-SRV01\\Witness",
+    "Respaldos":  "\\\\DC-SRV01\\Backups",
+    "GrupoAdmins":  "AD-HA\\Admins. del dominio",
+    "GrupoEquipos":  "AD-HA\\Equipos del dominio",
+    "Fecha":  "2026-12-13T07:15:23"
+}
