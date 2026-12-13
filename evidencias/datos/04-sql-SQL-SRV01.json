@@ -1,0 +1,14 @@
+﻿{
+    "Paso":  "04-instalar-sql",
+    "Equipo":  "SQL-SRV01",
+    "Clustering":  "Installed",
+    "SQL":  {
+                "Servidor":  "SQL-SRV01",
+                "Version":  "16.0.1000.6",
+                "Nivel":  "RTM",
+                "Edicion":  "Developer Edition (64-bit)",
+                "CuentaServicio":  "AD-HA\\sqlsvc",
+                "MaxMemoriaMB":  2048
+            },
+    "Fecha":  "2026-12-13T09:17:11"
+}

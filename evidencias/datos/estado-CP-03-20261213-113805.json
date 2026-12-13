@@ -1,0 +1,213 @@
+﻿{
+    "Etiqueta":  "CP-03",
+    "Primario":  "SQL-SRV01",
+    "AG":  [
+               {
+                   "AG":  "AG_OPERACIONES",
+                   "Replica":  "SQL-SRV01",
+                   "Rol":  "PRIMARY",
+                   "Modo":  "SYNCHRONOUS_COMMIT",
+                   "Failover":  "AUTOMATIC",
+                   "Conexion":  "CONNECTED",
+                   "Salud":  "HEALTHY",
+                   "Sincronizacion":  "SYNCHRONIZED",
+                   "ColaEnvioKB":  null,
+                   "ColaRedoKB":  null,
+                   "UltimoCommit":  "2026-12-13 11:38:10.297"
+               },
+               {
+                   "AG":  "AG_OPERACIONES",
+                   "Replica":  "SQL-SRV02",
+                   "Rol":  "SECONDARY",
+                   "Modo":  "SYNCHRONOUS_COMMIT",
+                   "Failover":  "AUTOMATIC",
+                   "Conexion":  "CONNECTED",
+                   "Salud":  "HEALTHY",
+                   "Sincronizacion":  "SYNCHRONIZED",
+                   "ColaEnvioKB":  60,
+                   "ColaRedoKB":  0,
+                   "UltimoCommit":  "2026-12-13 11:38:10.297"
+               }
+           ],
+    "MiembrosCluster":  [
+                            {
+                                "Miembro":  "SQL-SRV02",
+                                "Tipo":  "CLUSTER_NODE",
+                                "Estado":  "UP",
+                                "Votos":  1
+                            },
+                            {
+                                "Miembro":  "SQL-SRV01",
+                                "Tipo":  "CLUSTER_NODE",
+                                "Estado":  "UP",
+                                "Votos":  1
+                            },
+                            {
+                                "Miembro":  "Testigo del recurso compartido de archivos",
+                                "Tipo":  "FILE_SHARE_WITNESS",
+                                "Estado":  "UP",
+                                "Votos":  1
+                            }
+                        ],
+    "Cluster":  {
+                    "Nodos":  [
+                                  {
+                                      "Name":  "SQL-SRV01",
+                                      "Estado":  "Up"
+                                  },
+                                  {
+                                      "Name":  "SQL-SRV02",
+                                      "Estado":  "Up"
+                                  }
+                              ],
+                    "Grupos":  [
+                                   {
+                                       "Name":  "AG_OPERACIONES",
+                                       "OwnerNode":  {
+                                                         "BuildNumber":  20348,
+                                                         "Cluster":  "CL-SQLHA",
+                                                         "CSDVersion":  "",
+                                                         "Description":  "",
+                                                         "DrainStatus":  "NotInitiated",
+                                                         "DrainTarget":  4294967295,
+                                                         "DynamicWeight":  1,
+                                                         "Id":  "2",
+                                                         "MajorVersion":  10,
+                                                         "MinorVersion":  0,
+                                                         "Name":  "SQL-SRV01",
+                                                         "NeedsPreventQuorum":  0,
+                                                         "NodeHighestVersion":  720900,
+                                                         "NodeInstanceID":  "00000000-0000-0000-0000-000000000002",
+                                                         "NodeLowestVersion":  720900,
+                                                         "NodeName":  "SQL-SRV01",
+                                                         "NodeWeight":  1,
+                                                         "FaultDomain":  [
+                                                                             "Site:Site 192.168.20.0/24",
+                                                                             "Rack:",
+                                                                             "Chassis:"
+                                                                         ],
+                                                         "Model":  "VirtualBox",
+                                                         "Manufacturer":  "innotek GmbH",
+                                                         "SerialNumber":  "VirtualBox-b1c84b2e-0d7e-4d6d-84aa-ccd832d22a85",
+                                                         "State":  "Up",
+                                                         "StatusInformation":  "Normal",
+                                                         "Type":  "Node",
+                                                         "DetectedCloudPlatform":  "None"
+                                                     },
+                                       "Estado":  "Online"
+                                   },
+                                   {
+                                       "Name":  "Almacenamiento disponible",
+                                       "OwnerNode":  {
+                                                         "BuildNumber":  20348,
+                                                         "Cluster":  "CL-SQLHA",
+                                                         "CSDVersion":  "",
+                                                         "Description":  "",
+                                                         "DrainStatus":  "NotInitiated",
+                                                         "DrainTarget":  4294967295,
+                                                         "DynamicWeight":  1,
+                                                         "Id":  "2",
+                                                         "MajorVersion":  10,
+                                                         "MinorVersion":  0,
+                                                         "Name":  "SQL-SRV01",
+                                                         "NeedsPreventQuorum":  0,
+                                                         "NodeHighestVersion":  720900,
+                                                         "NodeInstanceID":  "00000000-0000-0000-0000-000000000002",
+                                                         "NodeLowestVersion":  720900,
+                                                         "NodeName":  "SQL-SRV01",
+                                                         "NodeWeight":  1,
+                                                         "FaultDomain":  [
+                                                                             "Site:Site 192.168.20.0/24",
+                                                                             "Rack:",
+                                                                             "Chassis:"
+                                                                         ],
+                                                         "Model":  "VirtualBox",
+                                                         "Manufacturer":  "innotek GmbH",
+                                                         "SerialNumber":  "VirtualBox-b1c84b2e-0d7e-4d6d-84aa-ccd832d22a85",
+                                                         "State":  "Up",
+                                                         "StatusInformation":  "Normal",
+                                                         "Type":  "Node",
+                                                         "DetectedCloudPlatform":  "None"
+                                                     },
+                                       "Estado":  "Offline"
+                                   },
+                                   {
+                                       "Name":  "Grupo de clústeres",
+                                       "OwnerNode":  {
+                                                         "BuildNumber":  20348,
+                                                         "Cluster":  "CL-SQLHA",
+                                                         "CSDVersion":  "",
+                                                         "Description":  "",
+                                                         "DrainStatus":  "NotInitiated",
+                                                         "DrainTarget":  4294967295,
+                                                         "DynamicWeight":  1,
+                                                         "Id":  "2",
+                                                         "MajorVersion":  10,
+                                                         "MinorVersion":  0,
+                                                         "Name":  "SQL-SRV01",
+                                                         "NeedsPreventQuorum":  0,
+                                                         "NodeHighestVersion":  720900,
+                                                         "NodeInstanceID":  "00000000-0000-0000-0000-000000000002",
+                                                         "NodeLowestVersion":  720900,
+                                                         "NodeName":  "SQL-SRV01",
+                                                         "NodeWeight":  1,
+                                                         "FaultDomain":  [
+                                                                             "Site:Site 192.168.20.0/24",
+                                                                             "Rack:",
+                                                                             "Chassis:"
+                                                                         ],
+                                                         "Model":  "VirtualBox",
+                                                         "Manufacturer":  "innotek GmbH",
+                                                         "SerialNumber":  "VirtualBox-b1c84b2e-0d7e-4d6d-84aa-ccd832d22a85",
+                                                         "State":  "Up",
+                                                         "StatusInformation":  "Normal",
+                                                         "Type":  "Node",
+                                                         "DetectedCloudPlatform":  "None"
+                                                     },
+                                       "Estado":  "Online"
+                                   }
+                               ],
+                    "Quorum":  "Testigo del recurso compartido de archivos",
+                    "PSComputerName":  "SQL-SRV01",
+                    "RunspaceId":  "703ace89-33e3-4c86-a358-feb58f44df76",
+                    "PSShowComputerName":  true
+                },
+    "VentasPorPrueba":  [
+                            {
+                                "Prueba":  "HISTORICO",
+                                "NodoRegistro":  "SQL-SRV01",
+                                "Pedidos":  260000
+                            },
+                            {
+                                "Prueba":  "CP-04-conexion-listener",
+                                "NodoRegistro":  "SQL-SRV01",
+                                "Pedidos":  103
+                            },
+                            {
+                                "Prueba":  "CP-06-cliente",
+                                "NodoRegistro":  "SQL-SRV01",
+                                "Pedidos":  49
+                            },
+                            {
+                                "Prueba":  "CP-06-cliente",
+                                "NodoRegistro":  "SQL-SRV02",
+                                "Pedidos":  137
+                            },
+                            {
+                                "Prueba":  "CP-05-falla-primario",
+                                "NodoRegistro":  "SQL-SRV02",
+                                "Pedidos":  361
+                            },
+                            {
+                                "Prueba":  "CP-05-falla-primario",
+                                "NodoRegistro":  "SQL-SRV01",
+                                "Pedidos":  207
+                            },
+                            {
+                                "Prueba":  "CP-09-control",
+                                "NodoRegistro":  "SQL-SRV01",
+                                "Pedidos":  2
+                            }
+                        ],
+    "Fecha":  "2026-12-13T11:38:05"
+}

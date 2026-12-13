@@ -1,0 +1,62 @@
+﻿{
+    "Paso":  "06-crear-ag",
+    "AG":  "AG_OPERACIONES",
+    "BaseDatos":  "BD_Operaciones",
+    "SegundosSiembra":  10,
+    "Primario":  "SQL-SRV01",
+    "Replicas":  [
+                     {
+                         "AG":  "AG_OPERACIONES",
+                         "Replica":  "SQL-SRV01",
+                         "Rol":  "PRIMARY",
+                         "Modo":  "SYNCHRONOUS_COMMIT",
+                         "Failover":  "AUTOMATIC",
+                         "Conexion":  "CONNECTED",
+                         "Salud":  "HEALTHY",
+                         "Sincronizacion":  "SYNCHRONIZED",
+                         "ColaEnvioKB":  null,
+                         "ColaRedoKB":  null,
+                         "UltimoCommit":  null
+                     },
+                     {
+                         "AG":  "AG_OPERACIONES",
+                         "Replica":  "SQL-SRV02",
+                         "Rol":  "SECONDARY",
+                         "Modo":  "SYNCHRONOUS_COMMIT",
+                         "Failover":  "AUTOMATIC",
+                         "Conexion":  "CONNECTED",
+                         "Salud":  "HEALTHY",
+                         "Sincronizacion":  "SYNCHRONIZED",
+                         "ColaEnvioKB":  60,
+                         "ColaRedoKB":  0,
+                         "UltimoCommit":  null
+                     }
+                 ],
+    "Listener":  [
+                     {
+                         "Listener":  "LST-SQLHA",
+                         "Puerto":  1433,
+                         "IP":  "192.168.20.40",
+                         "Estado":  "ONLINE"
+                     }
+                 ],
+    "Endpoints":  [
+                      {
+                          "Servidor":  "SQL-SRV01",
+                          "Endpoint":  "Hadr_endpoint",
+                          "Estado":  "STARTED",
+                          "Puerto":  5022,
+                          "Rol":  "ALL",
+                          "Cifrado":  "AES"
+                      },
+                      {
+                          "Servidor":  "SQL-SRV02",
+                          "Endpoint":  "Hadr_endpoint",
+                          "Estado":  "STARTED",
+                          "Puerto":  5022,
+                          "Rol":  "ALL",
+                          "Cifrado":  "AES"
+                      }
+                  ],
+    "Fecha":  "2026-12-13T11:21:10"
+}

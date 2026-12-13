@@ -1,0 +1,32 @@
+﻿{
+    "Prueba":  "CP-05-falla-primario",
+    "Inicio":  "2026-12-13 11:30:22.984",
+    "Fin":  "2026-12-13 11:33:22.598",
+    "Intentos":  295,
+    "Confirmadas":  286,
+    "Errores":  9,
+    "ReintentosYaConfirmados":  0,
+    "LatenciaPromedioMs":  0.3,
+    "LatenciaP95Ms":  0,
+    "Servidores":  [
+                       {
+                           "Servidor":  "SQL-SRV02",
+                           "Operaciones":  79
+                       },
+                       {
+                           "Servidor":  "SQL-SRV01",
+                           "Operaciones":  207
+                       }
+                   ],
+    "Interrupciones":  [
+                           {
+                               "UltimaOperacionOk":  "11:30:58.515",
+                               "PrimerError":  "11:30:58.939",
+                               "Recuperacion":  "11:31:34.768",
+                               "SegundosSinServicio":  36.25,
+                               "ServidorDespues":  "SQL-SRV01"
+                           }
+                       ],
+    "MaxSegundosSinServicio":  36.25,
+    "ArchivoCSV":  "CP-05-falla-primario-20261213-113022-cliente.csv"
+}

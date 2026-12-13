@@ -1,0 +1,34 @@
+﻿{
+    "Prueba":  "CP-12",
+    "SegundosHastaSincronizado":  133,
+    "Replicas":  [
+                     {
+                         "AG":  "AG_OPERACIONES",
+                         "Replica":  "SQL-SRV01",
+                         "Rol":  "PRIMARY",
+                         "Modo":  "SYNCHRONOUS_COMMIT",
+                         "Failover":  "AUTOMATIC",
+                         "Conexion":  "CONNECTED",
+                         "Salud":  "HEALTHY",
+                         "Sincronizacion":  "SYNCHRONIZED",
+                         "ColaEnvioKB":  null,
+                         "ColaRedoKB":  null,
+                         "UltimoCommit":  "2026-12-13 11:33:24.593"
+                     },
+                     {
+                         "AG":  "AG_OPERACIONES",
+                         "Replica":  "SQL-SRV02",
+                         "Rol":  "SECONDARY",
+                         "Modo":  "SYNCHRONOUS_COMMIT",
+                         "Failover":  "AUTOMATIC",
+                         "Conexion":  "CONNECTED",
+                         "Salud":  "HEALTHY",
+                         "Sincronizacion":  "SYNCHRONIZED",
+                         "ColaEnvioKB":  0,
+                         "ColaRedoKB":  282,
+                         "UltimoCommit":  "2026-12-13 11:31:44.857"
+                     }
+                 ],
+    "Resultado":  "Aprobado",
+    "Fecha":  "2026-12-13T11:35:41"
+}

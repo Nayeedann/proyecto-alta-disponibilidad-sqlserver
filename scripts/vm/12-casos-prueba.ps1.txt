@@ -32,10 +32,10 @@ switch ($Caso) {
         $d = Invoke-Command -ComputerName 'SQL-SRV01' -ArgumentList $c.Cluster {
             param($n)
             [pscustomobject]@{
-                Nodos  = @(Get-ClusterNode -Cluster $n | Select-Object Name, @{n='Estado';e={[string]$_.State}}, NodeWeight, DynamicWeight)
-                Quorum = [string](Get-ClusterQuorum -Cluster $n).QuorumResource
-                Testigo = [string](Get-ClusterResource -Cluster $n | Where-Object { $_.ResourceType.Name -eq 'File Share Witness' }).State
-                Redes  = @(Get-ClusterNetwork -Cluster $n | Select-Object Name, Address, @{n='Rol';e={[string]$_.Role}}, @{n='Estado';e={[string]$_.State}})
+                Nodos  = @(Get-ClusterNode | Select-Object Name, @{n='Estado';e={[string]$_.State}}, NodeWeight, DynamicWeight)
+                Quorum = [string](Get-ClusterQuorum).QuorumResource
+                Testigo = [string](Get-ClusterResource | Where-Object { $_.ResourceType.Name -eq 'File Share Witness' }).State
+                Redes  = @(Get-ClusterNetwork | Select-Object Name, Address, @{n='Rol';e={[string]$_.Role}}, @{n='Estado';e={[string]$_.State}})
             }
         }
         $d.Nodos | Format-Table -AutoSize; $d.Redes | Format-Table -AutoSize
@@ -108,7 +108,7 @@ SELECT @leer AS ProductosLeidos, @escribir AS Escritura;
         $t0 = Get-Date
         do {
             Start-Sleep 5
-            $st = @(Get-EstadoAG -Servidor $c.Listener)
+            $st = Get-EstadoAG -Servidor $c.Listener
             $listo = @($st | Where-Object Sincronizacion -eq 'SYNCHRONIZED').Count -eq 2
             Write-Host ('   ' + (($st | ForEach-Object { "$($_.Replica)=$($_.Sincronizacion)" }) -join '  '))
         } until ($listo -or ((Get-Date) - $t0).TotalMinutes -gt 10)

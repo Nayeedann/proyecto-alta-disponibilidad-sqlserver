@@ -1,0 +1,17 @@
+﻿{
+    "Prueba":  "CP-10",
+    "Rechazado":  true,
+    "MensajeCliente":  "Login failed for user \u0027intruso_cp10\u0027.",
+    "Privilegios":  {
+                        "ProductosLeidos":  500,
+                        "Escritura":  "DENEGADO (229): The INSERT permission was denied on the object \u0027BitacoraPruebas\u0027, database \u0027BD_Operaciones\u0027, schema \u0027dbo\u0027."
+                    },
+    "RegistroServidor":  [
+                             {
+                                 "LogDate":  "\/Date(1797179153100)\/",
+                                 "Text":  "Login failed for user \u0027intruso_cp10\u0027. Reason: An attempt to login using SQL authentication failed. Server is configured for Integrated authentication only. [CLIENT: 192.168.20.10]\r\n"
+                             }
+                         ],
+    "Resultado":  "Aprobado",
+    "Fecha":  "2026-12-13T11:25:54"
+}

@@ -1,0 +1,12 @@
+﻿{
+    "Prueba":  "CP-11",
+    "Consultas":  100,
+    "Clientes":  10,
+    "MinimoMs":  0.21,
+    "MaximoMs":  9.23,
+    "PromedioMs":  0.77,
+    "P95Ms":  1.08,
+    "ObjetivoMs":  500,
+    "Resultado":  "Aprobado",
+    "Fecha":  "2026-12-13T11:25:55"
+}

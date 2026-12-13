@@ -1,0 +1,40 @@
+﻿{
+    "Prueba":  "CP-02",
+    "Cluster":  {
+                    "Nodos":  [
+                                  {
+                                      "Name":  "SQL-SRV01",
+                                      "Estado":  "Up",
+                                      "NodeWeight":  1,
+                                      "DynamicWeight":  1
+                                  },
+                                  {
+                                      "Name":  "SQL-SRV02",
+                                      "Estado":  "Up",
+                                      "NodeWeight":  1,
+                                      "DynamicWeight":  1
+                                  }
+                              ],
+                    "Quorum":  "Testigo del recurso compartido de archivos",
+                    "Testigo":  "Online",
+                    "Redes":  [
+                                  {
+                                      "Name":  "Red de clústeres 1",
+                                      "Address":  "192.168.20.0",
+                                      "Rol":  "ClusterAndClient",
+                                      "Estado":  "Up"
+                                  },
+                                  {
+                                      "Name":  "Red de clústeres 2",
+                                      "Address":  "192.168.40.0",
+                                      "Rol":  "Cluster",
+                                      "Estado":  "Up"
+                                  }
+                              ],
+                    "PSComputerName":  "SQL-SRV01",
+                    "RunspaceId":  "d05e40a8-7b47-4e81-addc-46d4f5edd9fe",
+                    "PSShowComputerName":  true
+                },
+    "Resultado":  "Aprobado",
+    "Fecha":  "2026-12-13T11:38:02"
+}

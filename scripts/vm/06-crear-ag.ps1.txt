@@ -62,6 +62,8 @@ Write-Paso 'Base de datos y respaldo inicial listos' 'Ok'
 # 4. Grupo de disponibilidad ------------------------------------------------------------------
 Write-Paso "Creando grupo de disponibilidad $($c.AG)..."
 Invoke-SqlArchivo -Servidor 'SQL-SRV01' -Archivo (Join-Path $sqlDir '03-grupo-disponibilidad.sql') -Variables $vars | Out-Null
+$creado = Invoke-Sql -Servidor 'SQL-SRV01' -Consulta "SELECT COUNT(*) AS N FROM sys.availability_groups WHERE name = N'$($c.AG)'"
+if ($creado[0].N -eq 0) { throw "No se creo el grupo $($c.AG) en SQL-SRV01. Revise el error anterior." }
 $unido = Invoke-Sql -Servidor 'SQL-SRV02' -Consulta "SELECT COUNT(*) AS N FROM sys.availability_groups WHERE name = N'$($c.AG)'"
 if ($unido[0].N -eq 0) {
     Invoke-Sql -Servidor 'SQL-SRV02' -Consulta "ALTER AVAILABILITY GROUP [$($c.AG)] JOIN; ALTER AVAILABILITY GROUP [$($c.AG)] GRANT CREATE ANY DATABASE;" | Out-Null

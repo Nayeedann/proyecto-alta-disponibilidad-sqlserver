@@ -1,0 +1,22 @@
+﻿{
+    "Prueba":  "CP-04-conexion-listener",
+    "Inicio":  "2026-12-13 11:24:52.647",
+    "Fin":  "2026-12-13 11:25:52.581",
+    "Intentos":  103,
+    "Confirmadas":  103,
+    "Errores":  0,
+    "ReintentosYaConfirmados":  0,
+    "LatenciaPromedioMs":  0.6,
+    "LatenciaP95Ms":  0,
+    "Servidores":  [
+                       {
+                           "Servidor":  "SQL-SRV01",
+                           "Operaciones":  103
+                       }
+                   ],
+    "Interrupciones":  [
+
+                       ],
+    "MaxSegundosSinServicio":  0,
+    "ArchivoCSV":  "CP-04-conexion-listener-20261213-112452-cliente.csv"
+}

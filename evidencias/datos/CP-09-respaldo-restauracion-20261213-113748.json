@@ -1,0 +1,49 @@
+﻿{
+    "Prueba":  "CP-09-respaldo-restauracion",
+    "Primario":  "SQL-SRV01",
+    "Respaldos":  [
+                      "\\\\DC-SRV01\\Backups\\BD_Operaciones-20261213-113748-full.bak",
+                      "\\\\DC-SRV01\\Backups\\BD_Operaciones-20261213-113748-dif.bak",
+                      "\\\\DC-SRV01\\Backups\\BD_Operaciones-20261213-113748-log.trn"
+                  ],
+    "SegundosRespaldo":  1.5,
+    "SegundosRestauracion":  2.5,
+    "CheckDB":  "Sin errores",
+    "DetallesHuerfanos":  0,
+    "PedidosAntes":  260859,
+    "PedidosCP04":  103,
+    "PedidosTrasBorrado":  260756,
+    "EstadoAGTrasBorrado":  [
+                                {
+                                    "AG":  "AG_OPERACIONES",
+                                    "Replica":  "SQL-SRV01",
+                                    "Rol":  "PRIMARY",
+                                    "Modo":  "SYNCHRONOUS_COMMIT",
+                                    "Failover":  "AUTOMATIC",
+                                    "Conexion":  "CONNECTED",
+                                    "Salud":  "HEALTHY",
+                                    "Sincronizacion":  "SYNCHRONIZED",
+                                    "ColaEnvioKB":  null,
+                                    "ColaRedoKB":  null,
+                                    "UltimoCommit":  "2026-12-13 11:38:02.393"
+                                },
+                                {
+                                    "AG":  "AG_OPERACIONES",
+                                    "Replica":  "SQL-SRV02",
+                                    "Rol":  "SECONDARY",
+                                    "Modo":  "SYNCHRONOUS_COMMIT",
+                                    "Failover":  "AUTOMATIC",
+                                    "Conexion":  "CONNECTED",
+                                    "Salud":  "HEALTHY",
+                                    "Sincronizacion":  "SYNCHRONIZED",
+                                    "ColaEnvioKB":  0,
+                                    "ColaRedoKB":  0,
+                                    "UltimoCommit":  "2026-12-13 11:38:02.393"
+                                }
+                            ],
+    "BaseRestaurada":  "BD_Operaciones_Restaurada",
+    "PedidosCP04Recuperados":  103,
+    "PedidosFinal":  260859,
+    "Conclusion":  "La restauracion aislada fue integra y recupero las filas que la replica habia copiado como borradas",
+    "Fecha":  "2026-12-13T11:38:00"
+}

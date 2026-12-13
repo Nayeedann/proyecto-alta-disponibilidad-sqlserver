@@ -1,0 +1,37 @@
+﻿{
+    "Prueba":  "CP-01",
+    "Nombres":  [
+                    {
+                        "Nombre":  "DC-SRV01.ad-ha.test",
+                        "Esperada":  "192.168.20.10",
+                        "Resuelta":  "192.168.20.10",
+                        "Correcto":  true
+                    },
+                    {
+                        "Nombre":  "SQL-SRV01.ad-ha.test",
+                        "Esperada":  "192.168.20.21",
+                        "Resuelta":  "192.168.20.21",
+                        "Correcto":  true
+                    },
+                    {
+                        "Nombre":  "SQL-SRV02.ad-ha.test",
+                        "Esperada":  "192.168.20.22",
+                        "Resuelta":  "192.168.20.22",
+                        "Correcto":  true
+                    },
+                    {
+                        "Nombre":  "CL-SQLHA.ad-ha.test",
+                        "Esperada":  "192.168.20.30",
+                        "Resuelta":  "192.168.20.30",
+                        "Correcto":  true
+                    },
+                    {
+                        "Nombre":  "LST-SQLHA.ad-ha.test",
+                        "Esperada":  "192.168.20.40",
+                        "Resuelta":  "192.168.20.40",
+                        "Correcto":  true
+                    }
+                ],
+    "Resultado":  "Aprobado",
+    "Fecha":  "2026-12-13T11:24:44"
+}

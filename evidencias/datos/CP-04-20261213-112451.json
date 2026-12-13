@@ -1,0 +1,14 @@
+﻿{
+    "Prueba":  "CP-04",
+    "Conexion":  {
+                     "Primario":  "SQL-SRV01",
+                     "Base":  "BD_Operaciones",
+                     "Usuario":  "AD-HA\\Administrador",
+                     "Clientes":  2000,
+                     "Productos":  500,
+                     "Pedidos":  260000,
+                     "DatosMB":  1096
+                 },
+    "Resultado":  "Aprobado",
+    "Fecha":  "2026-12-13T11:24:51"
+}

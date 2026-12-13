@@ -1,0 +1,32 @@
+﻿{
+    "Prueba":  "CP-06-cliente",
+    "Inicio":  "2026-12-13 11:25:56.842",
+    "Fin":  "2026-12-13 11:27:26.324",
+    "Intentos":  188,
+    "Confirmadas":  186,
+    "Errores":  2,
+    "ReintentosYaConfirmados":  0,
+    "LatenciaPromedioMs":  0.5,
+    "LatenciaP95Ms":  0,
+    "Servidores":  [
+                       {
+                           "Servidor":  "SQL-SRV01",
+                           "Operaciones":  49
+                       },
+                       {
+                           "Servidor":  "SQL-SRV02",
+                           "Operaciones":  137
+                       }
+                   ],
+    "Interrupciones":  [
+                           {
+                               "UltimaOperacionOk":  "11:26:15.024",
+                               "PrimerError":  "11:26:15.360",
+                               "Recuperacion":  "11:26:18.569",
+                               "SegundosSinServicio":  3.54,
+                               "ServidorDespues":  "SQL-SRV02"
+                           }
+                       ],
+    "MaxSegundosSinServicio":  3.54,
+    "ArchivoCSV":  "CP-06-cliente-20261213-112556-cliente.csv"
+}

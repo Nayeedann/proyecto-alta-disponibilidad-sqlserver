@@ -19,9 +19,9 @@ $prim = Get-PrimarioActual
 $cluster = Invoke-Command -ComputerName $prim -ArgumentList $c.Cluster {
     param($n)
     [ordered]@{
-        Nodos    = @(Get-ClusterNode -Cluster $n | Select-Object Name, @{n='Estado';e={[string]$_.State}})
-        Grupos   = @(Get-ClusterGroup -Cluster $n | Select-Object Name, OwnerNode, @{n='Estado';e={[string]$_.State}})
-        Quorum   = [string](Get-ClusterQuorum -Cluster $n).QuorumResource
+        Nodos    = @(Get-ClusterNode | Select-Object Name, @{n='Estado';e={[string]$_.State}})
+        Grupos   = @(Get-ClusterGroup | Select-Object Name, OwnerNode, @{n='Estado';e={[string]$_.State}})
+        Quorum   = [string](Get-ClusterQuorum).QuorumResource
     }
 }
 Write-Paso 'Grupos del cluster'

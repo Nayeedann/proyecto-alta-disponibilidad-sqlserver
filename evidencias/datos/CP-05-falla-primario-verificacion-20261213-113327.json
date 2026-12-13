@@ -1,0 +1,22 @@
+﻿{
+    "Prueba":  "CP-05-falla-primario",
+    "ArchivoCSV":  "CP-05-falla-primario-20261213-113022-cliente.csv",
+    "OperacionesConfirmadasCliente":  286,
+    "FilasEnBase":  568,
+    "Perdidas":  0,
+    "Duplicadas":  0,
+    "ConfirmadasSinRespuesta":  0,
+    "FilasPorNodo":  [
+                         {
+                             "Nodo":  "SQL-SRV02",
+                             "Filas":  361
+                         },
+                         {
+                             "Nodo":  "SQL-SRV01",
+                             "Filas":  207
+                         }
+                     ],
+    "ServidorConsultado":  "SQL-SRV01",
+    "Conclusion":  "Sin perdida ni duplicacion de operaciones confirmadas (RPO = 0)",
+    "Fecha":  "2026-12-13T11:33:27"
+}

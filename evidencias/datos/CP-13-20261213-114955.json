@@ -1,0 +1,93 @@
+{
+  "Caso": "CP-13",
+  "Resultado": "Aprobado",
+  "Detalle": "12 de 12 archivos (PDF, Word y PowerPoint) descargados del sitio y abiertos",
+  "Url": "https://nayeedann.github.io/proyecto-alta-disponibilidad-sqlserver/documentos/",
+  "Archivos": [
+    {
+      "Archivo": "Articulo_IMRD_HA_SQLServer.docx",
+      "HTTP": 200,
+      "Bytes": 482433,
+      "IgualAlPublicado": true,
+      "Abre": true
+    },
+    {
+      "Archivo": "Articulo_IMRD_HA_SQLServer.pdf",
+      "HTTP": 200,
+      "Bytes": 282159,
+      "IgualAlPublicado": true,
+      "Abre": true
+    },
+    {
+      "Archivo": "Informe_Final_HA_SQLServer.docx",
+      "HTTP": 200,
+      "Bytes": 14331108,
+      "IgualAlPublicado": true,
+      "Abre": true
+    },
+    {
+      "Archivo": "Informe_Final_HA_SQLServer.pdf",
+      "HTTP": 200,
+      "Bytes": 4317781,
+      "IgualAlPublicado": true,
+      "Abre": true
+    },
+    {
+      "Archivo": "Manual_de_Despliegue.docx",
+      "HTTP": 200,
+      "Bytes": 402880,
+      "IgualAlPublicado": true,
+      "Abre": true
+    },
+    {
+      "Archivo": "Manual_de_Despliegue.pdf",
+      "HTTP": 200,
+      "Bytes": 216663,
+      "IgualAlPublicado": true,
+      "Abre": true
+    },
+    {
+      "Archivo": "Manual_de_Usuario.docx",
+      "HTTP": 200,
+      "Bytes": 400730,
+      "IgualAlPublicado": true,
+      "Abre": true
+    },
+    {
+      "Archivo": "Manual_de_Usuario.pdf",
+      "HTTP": 200,
+      "Bytes": 207667,
+      "IgualAlPublicado": true,
+      "Abre": true
+    },
+    {
+      "Archivo": "Plan_de_Pruebas.docx",
+      "HTTP": 200,
+      "Bytes": 385851,
+      "IgualAlPublicado": true,
+      "Abre": true
+    },
+    {
+      "Archivo": "Plan_de_Pruebas.pdf",
+      "HTTP": 200,
+      "Bytes": 210242,
+      "IgualAlPublicado": true,
+      "Abre": true
+    },
+    {
+      "Archivo": "Presentacion_Final_HA_SQLServer.pdf",
+      "HTTP": 200,
+      "Bytes": 878727,
+      "IgualAlPublicado": true,
+      "Abre": true
+    },
+    {
+      "Archivo": "Presentacion_Final_HA_SQLServer.pptx",
+      "HTTP": 200,
+      "Bytes": 1311079,
+      "IgualAlPublicado": true,
+      "Abre": true
+    }
+  ],
+  "Fecha": "2026-12-13T11:49:55"
+}

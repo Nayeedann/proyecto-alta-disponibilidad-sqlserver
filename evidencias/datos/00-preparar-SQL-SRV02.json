@@ -1,0 +1,11 @@
+﻿{
+    "Paso":  "00-preparar-nodo",
+    "Equipo":  "SQL-SRV02",
+    "IP":  "192.168.20.22",
+    "DNS":  "192.168.20.10",
+    "SistemaOperativo":  "Microsoft Windows Server 2022 Standard Evaluation",
+    "Version":  "10.0.20348",
+    "MemoriaGB":  4,
+    "CPUs":  2,
+    "Fecha":  "2026-12-13T14:59:45"
+}
