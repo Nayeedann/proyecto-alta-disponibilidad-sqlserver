@@ -1,6 +1,6 @@
 # Alta disponibilidad en Microsoft SQL Server con Always On sobre Windows Server 2022
 
-**Proyecto final de Sistemas Operativos I** · Universidad Privada de Tacna · Escuela Profesional de Ingeniería de Sistemas · 2026
+**Proyecto final de Sistemas Operativos I** · Universidad Privada de Tacna · Escuela Profesional de Ingeniería de Sistemas · 2026<br>
 Docente: Dr. Renzo Alberto Taco Coayla
 
 ### [Ver el sitio del proyecto](https://nayeedann.github.io/proyecto-alta-disponibilidad-sqlserver/)
